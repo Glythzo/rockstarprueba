@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>"Rockstar Games - Página de Videojuegos"</title>
+<style>
+body {
+  margin: 0;
+  background-color: #000;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  display: grid;
+  grid-template-rows: 120px auto 100px;
+  height: 100vh;
+  border: 4px solid #f5b400;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #000;
+  border-bottom: 3px solid #f5b400;
+  color: #f5b400;
+  gap: 15px;
+}
+
+header img {
+  width: 80px;
+  height: 80px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.main {
+  display: grid;
+  grid-template-columns: 25% 75%;
+  height: 100%;
+}
+
+iframe {
+  border: 3px solid #f5b400;
+  height: 100%;
+  width: 100%;
+}
+
+footer {
+  background-color: #000;
+  border-top: 3px solid #f5b400;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  color: #fff;
+}
+
+footer img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: 3px solid #f5b400;
+}
+
+footer p {
+  font-size: 18px;
+  margin: 0;
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Rockstar_Games_Logo.svg/250px-Rockstar_Games_Logo.svg.png">
+    <h1>Rockstar Games</h1>
+  </header>
+
+  <div class="main">
+    <iframe src="menu.html" name="menu"></iframe>
+    <iframe src="inicio.html" name="contenido"></iframe>
+  </div>
+
+  <footer>
+    <img src="autor.jpg" alt="Autor">
+    <p>Estudiante: Gerson Miguel Paz Pantoja</p>
+  </footer>
+</div>
+</body>
+</html>
